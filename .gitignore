@@ -66,6 +66,9 @@ yarn-error.log
 # testing
 /coverage
 
+# Bun
+bun.lock
+
 # Yarn
 .yarn/*
 !.yarn/patches
