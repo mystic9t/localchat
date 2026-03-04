@@ -1,5 +1,5 @@
 export const MODEL_CONFIG = {
-  name: 'qwen2.5-3b-instruct-q4_k_m.gguf',
+  name: 'Qwen3.5-2B-Q4_K_S.gguf',
   path: 'Documents/LocalChat/models/',
   contextLength: 2048,
   maxTokens: 512,
@@ -8,4 +8,4 @@ export const MODEL_CONFIG = {
   defaultSystemPrompt: 'You are a helpful AI assistant.',
 };
 
-export const MODEL_URL = 'https://huggingface.co/unsloth/Qwen2.5-3B-Instruct-GGUF/resolve/main/Qwen2.5-3B-Instruct-Q4_K_M.gguf';
+export const MODEL_URL = 'https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/main/Qwen3.5-2B-Q4_K_S.gguf';
